@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería Artesanal El Horno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Panadería Artesanal El Horno</h1>
+            <nav>
+                <ul>
+                    <li><a href="#descripcion">Descripción</a></li>
+                    <li><a href="#productos">Productos/Servicios</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="descripcion" class="section">
+        <div class="container">
+            <h2>Descripción del Negocio</h2>
+            <p>Panadería Artesanal El Horno es una panadería familiar ubicada en el corazón de Barcelona, especializada en panes y pasteles tradicionales elaborados con ingredientes naturales y técnicas artesanales. Fundada en 1985, nos enorgullecemos de ofrecer productos frescos y de calidad, manteniendo viva la tradición panadera catalana. Nuestro compromiso es con la comunidad, proporcionando alimentos deliciosos y sostenibles.</p>
+        </div>
+    </section>
+
+    <section id="productos" class="section">
+        <div class="container">
+            <h2>Productos y Servicios</h2>
+            <div class="productos-grid">
+                <div class="producto">
+                    <h3>Pan de Masa Madre</h3>
+                    <p>Elaborado con masa madre natural, fermentado lentamente para un sabor único. Precio: 3000 la unidad.</p>
+                </div>
+                <div class="producto">
+                    <h3>Croissants Artesanales</h3>
+                    <p>Croissants hojaldrados con mantequilla fresca. Precio: 300$ la unidad.</p>
+                </div>
+                <div class="producto">
+                    <h3>Tartas Personalizadas</h3>
+                    <p>Servicio de tartas a medida para eventos. Precio: Desde 2500$.</p>
+                </div>
+                <div class="producto">
+                    <h3>Café y Desayunos</h3>
+                    <p>Desayunos completos con nuestros productos a 8000$</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2>Galería de Imágenes</h2>
+            <div class="galeria">
+                <img src="foto1.jpg" alt="Pan artesanal" onclick="openModal(this.src)">
+                <img src="foto2.jpg" alt="Croissants" onclick="openModal(this.src)">
+                <img src="foto3.jpg" alt="Tarta de manzana" onclick="openModal(this.src)">
+                <img src="foto4.jpg" alt="Interior de la panadería" onclick="openModal(this.src)">
+            </div>
+            <div id="modal" class="modal">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <img id="modal-img" src="" alt="Imagen ampliada">
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="section">
+        <div class="container">
+            <h2>Ubicación</h2>
+            <p>Estamos ubicados en: Villa Ballester, Buenos Aires, Argentina.</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.123456789012!2d2.1749999999999998!3d41.385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f2b3c4d5e6%3A0x123456789abcdef!2sCarrer%20de%20la%20Princesa%2C%2025%2C%2008003%20Barcelona!5e0!3m2!1ses!2ses!4v1234567890123!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2>Medios de Contacto</h2>
+            <p>Teléfono: +34 93 123 45 67</p>
+            <p>Email: info@elhorno.com</p>
+            <p>Horarios: Lunes a Viernes 7:00 - 20:00, Sábados 8:00 - 14:00</p>
+            <form id="contact-form">
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Panadería Artesanal El Horno. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
